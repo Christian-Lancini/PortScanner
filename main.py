@@ -1,5 +1,6 @@
 import argparse
 from utils.portScanner import fullScan, portScan
+from utils.checkIP import checkIP
 
 parser = argparse.ArgumentParser()
 
@@ -29,10 +30,8 @@ def start():
     print("\n")
 
     print("Scanning...")
-    
-    if(len(ip) < 7 or len(ip) > 15):
-        print("Invalid IP.")
-        exit()
+ 
+    checkIP(ip)
 
     if port == None:
         fullScan(ip)

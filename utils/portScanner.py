@@ -1,4 +1,4 @@
-srom scapy.all import *
+from scapy.all import *
 
 ports = {
         21: "FTP", 
