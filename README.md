@@ -125,5 +125,3 @@ I will add a check on the IP addresses to verify that they are correct. [ADDED]
 
 - GitHub: [@Christian-Lancini](https://github.com/Christian-Lancini/)
 - Email: chrilanci00@gmail.com
-
->>>>>>> 80b49593844da578eda66f76dbeef6cc673d5ede
