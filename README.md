@@ -117,7 +117,12 @@ On Windows, run as administrator.
 
 ## Future improvements
 
+<<<<<<< HEAD
 I will add a check on the IP addresses to verify that they are correct. [ ADDED ]
+=======
+I will add a check on the IP addresses to verify that they are correct.
+
+>>>>>>> 80b49593844da578eda66f76dbeef6cc673d5ede
 
 
 ## Contact
@@ -127,3 +132,7 @@ I will add a check on the IP addresses to verify that they are correct. [ ADDED 
 - GitHub: [@Christian-Lancini](https://github.com/Christian-Lancini/)
 - Email: chrilanci00@gmail.com
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> 80b49593844da578eda66f76dbeef6cc673d5ede
